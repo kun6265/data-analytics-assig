@@ -1,0 +1,14 @@
+column_name,dtype,non_null_count,null_count,null_pct,unique_count
+order_id,str,505,0,0.0,500
+order_date,str,505,0,0.0,260
+customer_id,str,505,0,0.0,157
+customer_segment,str,505,0,0.0,3
+region,str,505,0,0.0,8
+product_category,str,505,0,0.0,4
+product_name,str,505,0,0.0,14
+quantity,int64,505,0,0.0,13
+unit_price,float64,505,0,0.0,499
+discount_pct,float64,463,42,8.32,5
+revenue,float64,505,0,0.0,500
+payment_method,str,505,0,0.0,5
+rating,float64,427,78,15.45,28

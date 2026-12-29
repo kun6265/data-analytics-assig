@@ -1,0 +1,5 @@
+product_category,order_count,total_revenue,avg_order_value,min_revenue,max_revenue
+Furniture,124,1820653.83,14682.69,1036.66,54818.1
+Electronics,139,951865.48,6847.95,671.3,47278.51
+Accessories,125,288149.26,2305.19,421.18,9337.68
+Office Supplies,117,168317.06,1438.61,160.19,12094.94

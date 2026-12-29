@@ -1,0 +1,263 @@
+{
+  "total_rows": 505,
+  "total_columns": 13,
+  "duplicate_rows": 5,
+  "distinct_orders": 500,
+  "region_casing_issues": 23,
+  "region_raw_values": [
+    "East",
+    "North",
+    "South",
+    "West",
+    "east",
+    "north",
+    "south",
+    "west"
+  ],
+  "quantity_bulk_outliers": 12,
+  "pandas_sql_mismatches": 0,
+  "schema": [
+    {
+      "column_name": "order_id",
+      "dtype": "str",
+      "non_null_count": 505,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 500
+    },
+    {
+      "column_name": "order_date",
+      "dtype": "str",
+      "non_null_count": 505,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 260
+    },
+    {
+      "column_name": "customer_id",
+      "dtype": "str",
+      "non_null_count": 505,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 157
+    },
+    {
+      "column_name": "customer_segment",
+      "dtype": "str",
+      "non_null_count": 505,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 3
+    },
+    {
+      "column_name": "region",
+      "dtype": "str",
+      "non_null_count": 505,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 8
+    },
+    {
+      "column_name": "product_category",
+      "dtype": "str",
+      "non_null_count": 505,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 4
+    },
+    {
+      "column_name": "product_name",
+      "dtype": "str",
+      "non_null_count": 505,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 14
+    },
+    {
+      "column_name": "quantity",
+      "dtype": "int64",
+      "non_null_count": 505,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 13
+    },
+    {
+      "column_name": "unit_price",
+      "dtype": "float64",
+      "non_null_count": 505,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 499
+    },
+    {
+      "column_name": "discount_pct",
+      "dtype": "float64",
+      "non_null_count": 463,
+      "null_count": 42,
+      "null_pct": 8.32,
+      "unique_count": 5
+    },
+    {
+      "column_name": "revenue",
+      "dtype": "float64",
+      "non_null_count": 505,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 500
+    },
+    {
+      "column_name": "payment_method",
+      "dtype": "str",
+      "non_null_count": 505,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "unique_count": 5
+    },
+    {
+      "column_name": "rating",
+      "dtype": "float64",
+      "non_null_count": 427,
+      "null_count": 78,
+      "null_pct": 15.45,
+      "unique_count": 28
+    }
+  ],
+  "summary_stats": [
+    {
+      "column_name": "quantity",
+      "non_null_count": 505,
+      "mean": 4.0,
+      "median": 4.0,
+      "min": 1.0,
+      "max": 23.0,
+      "std": 2.87,
+      "q1": 2.0,
+      "q3": 5.0
+    },
+    {
+      "column_name": "unit_price",
+      "non_null_count": 505,
+      "mean": 1789.74,
+      "median": 864.11,
+      "min": 189.21,
+      "max": 9160.73,
+      "std": 2317.4,
+      "q1": 525.49,
+      "q3": 1640.95
+    },
+    {
+      "column_name": "discount_pct",
+      "non_null_count": 463,
+      "mean": 9.81,
+      "median": 10.0,
+      "min": 0.0,
+      "max": 20.0,
+      "std": 7.13,
+      "q1": 5.0,
+      "q3": 15.0
+    },
+    {
+      "column_name": "revenue",
+      "non_null_count": 505,
+      "mean": 6394.03,
+      "median": 2990.48,
+      "min": 160.19,
+      "max": 54818.1,
+      "std": 9578.78,
+      "q1": 1387.14,
+      "q3": 6315.4
+    },
+    {
+      "column_name": "rating",
+      "non_null_count": 427,
+      "mean": 4.08,
+      "median": 4.1,
+      "min": 1.8,
+      "max": 5.0,
+      "std": 0.65,
+      "q1": 3.6,
+      "q3": 4.6
+    }
+  ],
+  "category_revenue": [
+    {
+      "product_category": "Furniture",
+      "order_count": 124,
+      "total_revenue": 1820653.83,
+      "avg_order_value": 14682.69,
+      "min_revenue": 1036.66,
+      "max_revenue": 54818.1
+    },
+    {
+      "product_category": "Electronics",
+      "order_count": 139,
+      "total_revenue": 951865.48,
+      "avg_order_value": 6847.95,
+      "min_revenue": 671.3,
+      "max_revenue": 47278.51
+    },
+    {
+      "product_category": "Accessories",
+      "order_count": 125,
+      "total_revenue": 288149.26,
+      "avg_order_value": 2305.19,
+      "min_revenue": 421.18,
+      "max_revenue": 9337.68
+    },
+    {
+      "product_category": "Office Supplies",
+      "order_count": 117,
+      "total_revenue": 168317.06,
+      "avg_order_value": 1438.61,
+      "min_revenue": 160.19,
+      "max_revenue": 12094.94
+    }
+  ],
+  "duplicate_orders": [
+    {
+      "order_id": "ORD-1013",
+      "order_date": "2026-01-04",
+      "customer_id": "CUST-133",
+      "product_name": "Wireless Mouse",
+      "quantity": 3,
+      "revenue": 2348.49,
+      "occurrence_count": 2
+    },
+    {
+      "order_id": "ORD-1048",
+      "order_date": "2026-10-09",
+      "customer_id": "CUST-223",
+      "product_name": "Standing Desk Mat",
+      "quantity": 3,
+      "revenue": 4745.68,
+      "occurrence_count": 2
+    },
+    {
+      "order_id": "ORD-1139",
+      "order_date": "2026-02-21",
+      "customer_id": "CUST-115",
+      "product_name": "Notebook Pack",
+      "quantity": 2,
+      "revenue": 546.62,
+      "occurrence_count": 2
+    },
+    {
+      "order_id": "ORD-1291",
+      "order_date": "2026-09-07",
+      "customer_id": "CUST-184",
+      "product_name": "Standing Desk Mat",
+      "quantity": 1,
+      "revenue": 1545.7,
+      "occurrence_count": 2
+    },
+    {
+      "order_id": "ORD-1412",
+      "order_date": "2026-04-30",
+      "customer_id": "CUST-180",
+      "product_name": "Phone Dock",
+      "quantity": 2,
+      "revenue": 1237.89,
+      "occurrence_count": 2
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+order_id,order_date,customer_id,product_name,quantity,revenue,occurrence_count
+ORD-1013,2026-01-04,CUST-133,Wireless Mouse,3,2348.49,2
+ORD-1048,2026-10-09,CUST-223,Standing Desk Mat,3,4745.68,2
+ORD-1139,2026-02-21,CUST-115,Notebook Pack,2,546.62,2
+ORD-1291,2026-09-07,CUST-184,Standing Desk Mat,1,1545.7,2
+ORD-1412,2026-04-30,CUST-180,Phone Dock,2,1237.89,2
