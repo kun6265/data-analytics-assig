@@ -1,0 +1,71 @@
+{
+  "cleaning": {
+    "before_rows": 505,
+    "after_rows": 500,
+    "duplicates_removed": 5,
+    "region_casing_fixed": 23,
+    "before_regions": [
+      "East",
+      "North",
+      "South",
+      "West",
+      "east",
+      "north",
+      "south",
+      "west"
+    ],
+    "after_regions": [
+      "East",
+      "North",
+      "South",
+      "West"
+    ],
+    "before_null_discount": 42,
+    "before_null_rating": 78,
+    "rating_median_imputed": 4.1,
+    "after_total_nulls": 0,
+    "revenue_formula_mismatches": 0,
+    "date_min": "2026-01-02",
+    "date_max": "2026-12-22",
+    "total_revenue": 3218561.25,
+    "mean_revenue": 6437.12,
+    "median_revenue": 2994.14,
+    "q1_revenue": 1387.15,
+    "q3_revenue": 6395.64
+  },
+  "chart_1_category_region": {
+    "file": "outputs\\charts\\01_revenue_by_category_region.png",
+    "top_category": "Furniture",
+    "top_category_revenue": 1814362.45,
+    "top_category_share_pct": 56.4,
+    "lowest_category": "Office Supplies",
+    "lowest_category_revenue": 167770.44,
+    "top_region": "South",
+    "top_region_revenue": 947367.25,
+    "category_totals": {
+      "Furniture": 1814362.45,
+      "Electronics": 949516.99,
+      "Accessories": 286911.37,
+      "Office Supplies": 167770.44
+    }
+  },
+  "chart_2_monthly_trend": {
+    "file": "outputs\\charts\\02_monthly_revenue_trend.png",
+    "months_count": 12,
+    "peak_month": "Aug 2026",
+    "peak_revenue": 422552.41,
+    "lowest_month": "Dec 2026",
+    "lowest_revenue": 163869.33,
+    "avg_monthly_revenue": 268213.44
+  },
+  "chart_3_revenue_distribution": {
+    "file": "outputs\\charts\\03_revenue_distribution.png",
+    "mean_revenue": 6437.12,
+    "median_revenue": 2994.14,
+    "q1_revenue": 1387.15,
+    "q3_revenue": 6395.64,
+    "max_revenue": 54818.1,
+    "skewness": 2.9,
+    "orders_above_15k": 58
+  }
+}

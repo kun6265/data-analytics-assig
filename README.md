@@ -1,17 +1,38 @@
-# Assignment 1: Load and Explore a Dataset
+# Data Analytics Assignments
 
-- **Track:** Data Analytics
-- **Senior Mentor:** Arjun Mehta
-- **Objective:** Import raw CSV data, inspect rows/columns/data types, compute fundamental descriptive summary statistics (mean, median, min, max) using **Python (Pandas)** and **Advanced SQL (CTEs & Window Functions)**, and document 3 initial observations on dataset structure and quality.
+Repository containing completed deliverables for **Assignment 1** (Load & Explore) and **Assignment 2** (Data Cleaning & Exploratory Visualization) using **Python (Pandas, Matplotlib, Seaborn)**, **Jupyter Notebook**, and **Advanced SQL (CTEs & Window Functions)**.
 
 ---
 
-## Checklist (4/4 Steps Completed)
+## Assignment 2: Data Cleaning & Exploratory Visualization
 
-- [x] **Step 1:** Load a sample CSV dataset (`data/sales_records.csv` — 505 rows × 13 columns)
-- [x] **Step 2:** Inspect total rows, column names, data types, missing values, and duplicates
-- [x] **Step 3:** Calculate descriptive summary statistics (`mean`, `median`, `min`, `max`, `std`, `Q1`, `Q3`) using **both Pandas and Advanced SQL** (0 mismatches)
-- [x] **Step 4:** Document 3 initial observations regarding structure and quality ([OBSERVATIONS.md](OBSERVATIONS.md))
+### Checklist (4/4 Steps Completed)
+- [x] **Step 1:** Identified & handled missing values (`discount_pct`: 42 nulls → `0.0`, `rating`: 78 nulls → median `4.1` with provenance flags), removed **5 exact duplicates**, and standardized **23 lowercase `region` values** → saved clean dataset to [data/sales_records_cleaned.csv](data/sales_records_cleaned.csv) (500 rows, 0 nulls, 0 duplicates).
+- [x] **Step 2:** Created **3 well-formatted exploratory charts** in `outputs/charts/`:
+  1. Grouped Bar Chart — `01_revenue_by_category_region.png`
+  2. Line Chart with 3-Month Moving Average — `02_monthly_revenue_trend.png`
+  3. Histogram + KDE Distribution — `03_revenue_distribution.png`
+- [x] **Step 3:** Every chart includes clear titles, labeled X/Y axes, value/peak annotations, and visible legends.
+- [x] **Step 4:** Concise **2–3 sentence trend summary** for every chart documented in [CHART_SUMMARIES.md](CHART_SUMMARIES.md).
+
+### Key Charts
+| Chart | Preview |
+| --- | --- |
+| **1. Revenue by Category & Region** | ![Category & Region Bar Chart](outputs/charts/01_revenue_by_category_region.png) |
+| **2. Monthly Revenue Trend (2026)** | ![Monthly Revenue Line Chart](outputs/charts/02_monthly_revenue_trend.png) |
+| **3. Order Revenue Distribution** | ![Revenue Distribution Histogram](outputs/charts/03_revenue_distribution.png) |
+
+See [outputs/cleaning_report.md](outputs/cleaning_report.md) for the full before-vs-after cleaning audit log and [CHART_SUMMARIES.md](CHART_SUMMARIES.md) for the trend summaries.
+
+---
+
+## Assignment 1: Load and Explore a Dataset
+
+### Checklist (4/4 Steps Completed)
+- [x] **Step 1:** Loaded sample CSV dataset (`data/sales_records.csv` — 505 rows × 13 columns)
+- [x] **Step 2:** Inspected total rows, column names, data types, missing values, and duplicates
+- [x] **Step 3:** Computed descriptive summary statistics (`mean`, `median`, `min`, `max`, `std`, `Q1`, `Q3`) using **both Pandas and Advanced SQL** (0 mismatches)
+- [x] **Step 4:** Documented 3 initial observations regarding structure and quality ([OBSERVATIONS.md](OBSERVATIONS.md))
 
 ---
 
@@ -20,54 +41,35 @@
 ```text
 .
 ├── data/
-│   └── sales_records.csv              # Sample sales dataset (505 rows, 13 columns)
+│   ├── sales_records.csv              # Raw sample sales dataset (505 rows, 13 columns)
+│   └── sales_records_cleaned.csv      # Cleaned dataset (500 rows, 0 nulls, 0 duplicates)
 ├── notebooks/
-│   └── assignment1_exploration.ipynb  # Executed Jupyter Notebook (ready to view/run)
+│   └── assignment1_exploration.ipynb  # Executed Jupyter Notebook (Assignment 1)
 ├── outputs/
+│   ├── charts/
+│   │   ├── 01_revenue_by_category_region.png
+│   │   ├── 02_monthly_revenue_trend.png
+│   │   └── 03_revenue_distribution.png
 │   ├── category_revenue.csv           # SQL category revenue breakdown
+│   ├── cleaning_report.md             # Before vs. after data cleaning audit log
+│   ├── cleaning_summary.json          # Machine-readable cleaning & chart metrics
 │   ├── duplicate_orders.csv           # Detected exact duplicate orders
-│   ├── exploration_summary.json       # Full machine-readable exploration summary
+│   ├── exploration_summary.json       # Assignment 1 exploration summary
 │   ├── schema_inspection.csv          # Column names, dtypes, nulls, unique counts
-│   ├── summary_report.md              # Auto-generated Markdown report
+│   ├── summary_report.md              # Auto-generated Assignment 1 report
 │   └── summary_stats.csv              # Descriptive statistics table
 ├── sql/
 │   └── exploration_queries.sql        # Advanced SQL queries (CTE + Window Functions)
 ├── src/
-│   ├── build_notebook.py              # Rebuilds the executed Jupyter Notebook
-│   ├── explore_dataset.py             # Main Python/Pandas + SQLite verification script
+│   ├── build_notebook.py              # Rebuilds the Assignment 1 Jupyter Notebook
+│   ├── clean_and_visualize.py         # Assignment 2 cleaning + 3 charts pipeline
+│   ├── explore_dataset.py             # Assignment 1 Pandas + SQLite verification
 │   └── generate_dataset.py            # Reproducible CSV dataset generator
-├── OBSERVATIONS.md                    # 3 detailed initial observations & next steps
+├── CHART_SUMMARIES.md                 # 2–3 sentence trend summary for each chart
+├── OBSERVATIONS.md                    # Assignment 1: 3 initial observations
 ├── requirements.txt                   # Python dependencies
-└── README.md                          # Assignment overview & submission guide
+└── README.md                          # Project overview & documentation
 ```
-
----
-
-## Key Results Summary
-
-### Dataset Inspection
-- **Shape:** 505 rows × 13 columns (500 distinct orders + 5 exact duplicate rows)
-- **Missing Values:** `rating` (78 nulls / 15.45%), `discount_pct` (42 nulls / 8.32%)
-- **Formatting Issues:** `region` has 23 lowercase rows (8 raw values instead of 4)
-- **Bulk Outliers:** 12 orders exceed the IQR upper fence for `quantity`
-- **Pandas vs. Advanced SQL Cross-Check:** **0 mismatches**
-
-### Descriptive Summary Statistics (Numeric Columns)
-
-| Column | Non-Null Count | Mean | Median | Min | Max | Std Dev |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| `quantity` | 505 | 4.00 | 4.00 | 1.00 | 23.00 | 2.87 |
-| `unit_price` | 505 | 1789.74 | 864.11 | 189.21 | 9160.73 | 2317.40 |
-| `discount_pct` | 463 | 9.81 | 10.00 | 0.00 | 20.00 | 7.13 |
-| `revenue` | 505 | 6394.03 | 2990.48 | 160.19 | 54818.10 | 9578.78 |
-| `rating` | 427 | 4.08 | 4.10 | 1.80 | 5.00 | 0.65 |
-
-### 3 Initial Observations (Brief)
-1. **Missing values are isolated to optional fields:** Only `rating` (15.45%) and `discount_pct` (8.32%) have nulls; all core transaction fields are 100% complete.
-2. **Duplicates and inconsistent casing need cleaning:** 5 exact duplicate orders exist (`ORD-1013`, `ORD-1048`, `ORD-1139`, `ORD-1291`, `ORD-1412`), and 23 `region` values use lowercase casing.
-3. **Revenue and unit price are strongly right-skewed:** Mean revenue (6,394.03) is 2.14× the median (2,990.48), driven by high-ticket Furniture orders and 12 bulk-quantity outliers.
-
-See [OBSERVATIONS.md](OBSERVATIONS.md) for full details and recommended cleaning actions.
 
 ---
 
@@ -76,12 +78,9 @@ See [OBSERVATIONS.md](OBSERVATIONS.md) for full details and recommended cleaning
 ```bash
 pip install -r requirements.txt
 
-# Run full Pandas + Advanced SQL exploration and regenerate outputs/
+# Assignment 1: Load, inspect & compute Pandas + Advanced SQL stats
 python src/explore_dataset.py
 
-# (Optional) Regenerate sample dataset or Jupyter notebook
-python src/generate_dataset.py
-python src/build_notebook.py
+# Assignment 2: Clean dataset & generate all 3 exploratory charts
+python src/clean_and_visualize.py
 ```
-
-You can also open `notebooks/assignment1_exploration.ipynb` directly in Jupyter Lab / VS Code to inspect every step and pre-executed output.
