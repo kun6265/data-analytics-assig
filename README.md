@@ -1,6 +1,23 @@
 # Data Analytics Assignments
 
-Repository containing completed deliverables for **Assignment 1** (Load & Explore) and **Assignment 2** (Data Cleaning & Exploratory Visualization) using **Python (Pandas, Matplotlib, Seaborn)**, **Jupyter Notebook**, and **Advanced SQL (CTEs & Window Functions)**.
+Repository containing completed deliverables for **Assignment 1** (Load & Explore), **Assignment 2** (Data Cleaning & Exploratory Visualization), and **Assignment 3** (1-Page Data Analysis Report) using **Python (Pandas, Matplotlib, Seaborn)**, **Jupyter Notebook**, **SQLite Advanced SQL**, and **Google BigQuery Standard SQL**.
+
+---
+
+## Assignment 3: Create a Simple Data Analysis Report
+
+### Checklist (4/4 Steps Completed)
+- [x] **Step 1:** Structured a **1-page summary report** with **Background**, **Key Findings**, and **Conclusion** sections
+- [x] **Step 2:** Embedded the **2 best visual charts** (Category/Region Bar Chart & Monthly Revenue Line Chart) with explanatory bullet points
+- [x] **Step 3:** Highlighted the **top 3 actionable business takeaways** backed by FY 2026 metrics
+- [x] **Step 4:** Formatted neatly with executive headings, KPI cards, clear typography, and exact single-page A4 layout
+
+### Deliverables
+- **1-Page Stakeholder PDF Report:** [outputs/data_analysis_report_1page.pdf](outputs/data_analysis_report_1page.pdf)
+- **Preview Image:** ![1-Page Data Analysis Report](outputs/data_analysis_report_1page.png)
+- **GitHub Markdown Report:** [DATA_ANALYSIS_REPORT.md](DATA_ANALYSIS_REPORT.md)
+- **BigQuery Synthesis Queries:** [sql/bigquery_summary_queries.sql](sql/bigquery_summary_queries.sql)
+- **Report Generator Script:** [src/build_report.py](src/build_report.py)
 
 ---
 
